@@ -3,6 +3,7 @@
     export let data: ImageData | null = null;
     export let height: number = 100;
     export let color: string = 'gray'; // 'rgb' or specific color
+    export let className: string = "w-full bg-white border border-gray-200 rounded overflow-hidden";
     
     let canvas: HTMLCanvasElement;
 
@@ -83,7 +84,7 @@
     }
 </script>
 
-<div class="w-full bg-white border border-gray-200 rounded overflow-hidden">
+<div class={className}>
     <canvas 
         bind:this={canvas} 
         width={256 * 2} 

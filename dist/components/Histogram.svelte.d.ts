@@ -15,6 +15,7 @@ declare const Histogram: $$__sveltets_2_IsomorphicComponent<{
     data?: ImageData | null;
     height?: number;
     color?: string;
+    className?: string;
 }, {
     [evt: string]: CustomEvent<any>;
 }, {}, {}, string>;
